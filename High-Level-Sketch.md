@@ -1,0 +1,1 @@
+![](https://github.com/mitalikhoje/EE461L-MAMA/blob/main/sketch.jpg)
